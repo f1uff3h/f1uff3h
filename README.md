@@ -6,7 +6,7 @@
 
 - Fluent in:
   
-[![My Skills](https://skillicons.dev/icons?i=ansible,arch,azure,bash,bitbucket,debian,docker,gcp,git,github,gitlab,go,grafana,js,kubernetes,linux,md,mongodb,mysql,neovim,nestjs,nginx,postgres,powershell,prometheus,py,raspberrypi,redhat,regex,terraform,ts,vim,windows&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ansible,arch,azure,bash,bitbucket,debian,docker,gcp,git,github,gitlab,go,grafana,js,kubernetes,linux,md,mongodb,mysql,neovim,nestjs,nginx,postgres,powershell,prometheus,py,raspberrypi,redhat,regex,terraform,ts,vim,windows&perline=9)](https://skillicons.dev)
 
 <!-- Tech stack: -->
 - 📜 My certifications:
