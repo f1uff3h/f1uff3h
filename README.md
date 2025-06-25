@@ -1,12 +1,12 @@
 ### Hi there <img src="./src/hello.gif" width="30">
 
-### I'm Petre (aka fluffeh) a DevOps engineer, homelabber and overall tech enthusiast
+### I'm Petre (aka fluffeh) DevOps/Platform engineer, homelabber and overall tech enthusiast
 
 
 
 - Fluent in:
   
-[![My Skills](https://skillicons.dev/icons?i=ansible,arch,azure,bash,debian,docker,git,go,grafana,kubernetes,linux,md,mongodb,mysql,neovim,postgres,powershell,prometheus,raspberrypi,redhat,regex,terraform,vim,windows&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ansible,arch,azure,bash,bitbucket,debian,docker,gcp,git,github,gitlab,go,grafana,js,kubernetes,linux,md,mongodb,mysql,neovim,nestjs,nginx,postgres,powershell,prometheus,py,raspberrypi,redhat,regex,terraform,ts,vim,windows&perline=8)](https://skillicons.dev)
 
 <!-- Tech stack: -->
 - 📜 My certifications:
